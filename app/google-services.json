@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220456166701",
+    "project_id": "desafio03-3194c",
+    "storage_bucket": "desafio03-3194c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220456166701:android:1d2fb6a20ed17665c59fa4",
+        "android_client_info": {
+          "package_name": "com.example.desafio03"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApekMnXcmo_uxjEPcHa0mVp6qXijyRdwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

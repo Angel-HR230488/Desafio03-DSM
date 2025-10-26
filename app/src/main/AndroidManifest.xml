@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.desafio03">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Desafio03"
+        android:allowBackup="true"
+        android:theme="@style/Theme.Desafio03">
+
+        <!-- Otras activities SIN intent-filter pueden omitirse o marcarse exported=false -->
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- LAUNCHER: DEBE tener exported="true" -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true">
+            <!-- Login será la pantalla inicial por ahora -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.candidate.OffersActivity" android:exported="false" />
+        <activity android:name=".ui.interviewer.RequestsActivity" android:exported="false" />
+        <activity android:name=".ui.candidate.MyApplicationsActivity" android:exported="false" />
+
+
+
+    </application>
+</manifest>

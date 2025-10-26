@@ -1,0 +1,7 @@
+<resources>
+    <!-- Tema principal de la app -->
+    <style name="Theme.Desafio03" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Si quieres, define colores acá -->
+        <!-- <item name="colorPrimary">@color/purple_500</item> -->
+    </style>
+</resources>
